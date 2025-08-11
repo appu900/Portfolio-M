@@ -13,6 +13,7 @@ export default function Hero() {
   const [theme, setTheme] = useState<"light" | "dark">("dark");
 
   useEffect(() => {
+    console.log("")
     const timer = setInterval(() => {
       setTime(new Date().toLocaleTimeString("en-US", { timeZone: "Asia/Kolkata", hour12: true }));
     }, 1000);
